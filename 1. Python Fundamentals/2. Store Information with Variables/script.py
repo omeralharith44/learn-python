@@ -12,3 +12,7 @@ print(meal_total)
 my_party = 7
 
 print(my_party)
+
+my_party = 10
+
+print(my_party)
